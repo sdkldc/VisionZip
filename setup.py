@@ -3,7 +3,7 @@ from setuptools import setup, find_packages
 setup(
     name="visionzip",
     version="0.1.3",
-    packages=find_packages(where='visionzip'),
+    packages=find_packages(),
     author="Senqiao Yang",
     author_email="yangsenqiao.ai@gmail.com",
     description="VisionZip: Longer is Better but Not Necessary in Vision Language Models",

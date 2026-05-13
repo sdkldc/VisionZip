@@ -10,3 +10,20 @@ env/
 *.egg-info/
 dist/
 build/
+
+# Local nested repositories managed separately
+/LLaVA/
+/lmms-eval/
+/divprune/
+
+# Local experiment artifacts
+/results/
+/checkpoints/
+/outputs/
+/output/
+/wandb/
+
+# Local environment dumps and assistant/session files
+/.codex
+/lmms-repro.txt
+/visionzip.txt
